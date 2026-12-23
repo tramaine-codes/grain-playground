@@ -1,4 +1,6 @@
-import List from "list"
+module Main
+
+from "list" include List
 
 let rec last = list => {
   match (list) {
